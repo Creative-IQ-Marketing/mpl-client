@@ -774,7 +774,7 @@ function DeferredChrome() {
   );
 }
 
-function AppShell() {
+export function AppShell() {
   return (
     <>
       <RouteSEO />

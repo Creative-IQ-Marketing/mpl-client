@@ -7,7 +7,7 @@ import { ViteImageOptimizer } from "vite-plugin-image-optimizer";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [
     tailwindcss(),
     react(),
@@ -27,11 +27,15 @@ export default defineConfig({
   build: {
     rollupOptions: {
       output: {
-        manualChunks: {
-          "vendor-react": ["react", "react-dom", "react-router-dom"],
-          "vendor-motion": ["framer-motion"],
-          "vendor-ui": ["lucide-react"],
-        },
+        // The SSR build (build-time page content) keeps dependencies external,
+        // so vendor chunks only apply to the client build.
+        manualChunks: isSsrBuild
+          ? undefined
+          : {
+              "vendor-react": ["react", "react-dom", "react-router-dom"],
+              "vendor-motion": ["framer-motion"],
+              "vendor-ui": ["lucide-react"],
+            },
       },
     },
   },
@@ -41,4 +45,4 @@ export default defineConfig({
       "@": path.resolve(__dirname, "./src"),
     },
   },
-});
+}));

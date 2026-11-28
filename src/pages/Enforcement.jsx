@@ -53,9 +53,9 @@ const HeroSection = () => {
           <div className="inline-block px-4 py-1.5 bg-mpl-blue/10 text-mpl-blue rounded-full text-sm font-bold tracking-wider mb-6 uppercase border border-mpl-blue/20">
             Enforcing Court Orders and Protecting Your Rights
           </div>
-          <h1 className="text-5xl md:text-7xl font-serif font-bold text-mpl-navy mb-8 leading-tight">
+          <h2 className="text-5xl md:text-7xl font-serif font-bold text-mpl-navy mb-8 leading-tight">
             Enforcement of Court Orders <br />
-          </h1>
+          </h2>
           <p className="text-xl text-gray-600 mb-10 max-w-2xl mx-auto leading-relaxed">
             When the other party is not following court orders, it can disrupt
             your life and your child's stability. Enforcement ensures that
