@@ -1,4 +1,5 @@
 import { Award, Star, Crown, Medal, Trophy, Newspaper } from "lucide-react";
+import { Holiday } from "../../seasonal";
 
 const Awards = () => {
   const awards = [
@@ -48,6 +49,7 @@ const Awards = () => {
 
   return (
     <section className="relative py-24 md:py-32 bg-gradient-to-b from-gray-50 to-white overflow-hidden">
+      <Holiday part="PaperFlakes" side="left" set="b" seed={2} />
       {/* Subtle background element */}
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-0 right-0 w-96 h-96 bg-mpl-blue/3 rounded-full blur-3xl" />

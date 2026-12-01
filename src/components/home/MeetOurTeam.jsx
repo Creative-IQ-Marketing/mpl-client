@@ -8,6 +8,7 @@ import KaylaImg from "../../assets/team/optimized/Kayla.webp";
 import MirandaImg from "../../assets/team/optimized/Miranda.webp";
 import { motion } from "framer-motion";
 import { Gavel } from "lucide-react";
+import { Holiday } from "../../seasonal";
 const Motion = motion;
 
 const MeetOurTeam = () => {
@@ -68,6 +69,7 @@ const MeetOurTeam = () => {
 
   return (
     <section className="relative overflow-hidden py-24 md:py-32">
+      <Holiday part="PaperFlakes" side="left" set="b" seed={3} />
       {/* Animated Background */}
       <div className="pointer-events-none absolute inset-0">
         {/* Gradient Background */}

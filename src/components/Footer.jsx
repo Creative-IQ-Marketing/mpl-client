@@ -3,11 +3,13 @@ import { Link } from "react-router-dom";
 import { Facebook, Instagram, Linkedin, Youtube } from "lucide-react";
 import { FaTiktok } from "react-icons/fa6";
 import logo from "../assets/newlogosmpl/MPL BLUE LOGO.png";
+import { Holiday } from "../seasonal";
 
 const Footer = () => {
   return (
     <footer className="bg-mpl-navy text-white pt-16 pb-8 text-sm">
       <div className="max-w-7xl mx-auto px-6">
+        <Holiday part="FooterGreeting" />
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-12 border-b border-white/10 pb-12">
           {/* Brand */}
           <div className="col-span-1 md:col-span-1">

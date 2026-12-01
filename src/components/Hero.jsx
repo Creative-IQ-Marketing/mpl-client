@@ -7,6 +7,7 @@ import slide2Webp1280 from "../assets/hero/optimized/slide-2-1280.webp";
 import slide3Jpg from "../assets/hero/optimized/slide-3.jpg";
 import slide3Webp960 from "../assets/hero/optimized/slide-3-960.webp";
 import slide3Webp1280 from "../assets/hero/optimized/slide-3-1280.webp";
+import { Holiday } from "../seasonal";
 
 const HERO0_WEBP_SRCSET =
   "/hero/hero-640.webp 640w, /hero/hero-960.webp 960w, /hero/hero-1280.webp 1280w, /hero/hero-1600.webp 1600w";
@@ -142,6 +143,8 @@ const Hero = () => {
           );
         })}
       </div>
+
+      <Holiday part="HeroWinter" />
 
       {/* Content always visible — no fade gate */}
       <div className="relative z-20 min-h-screen flex items-center justify-center pt-20">

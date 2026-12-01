@@ -9,6 +9,7 @@ import Testimonials from "../components/home/Testimonials";
 import NewsAndResources from "../components/home/NewsAndResources";
 import Consultation from "../components/home/Consultation";
 import Achievements from "../components/home/Achievements";
+import { Holiday } from "../seasonal";
 
 const Home = () => {
   return (
@@ -22,6 +23,7 @@ const Home = () => {
         <MeetOurTeam />
         <TrustedBy />
         <Testimonials />
+        <Holiday part="HolidayMosaic" />
         <Consultation />
         <Achievements />
       </div>

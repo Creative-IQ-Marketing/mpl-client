@@ -9,6 +9,7 @@ import {
   FaYoutube,
 } from "react-icons/fa6";
 import logo from "../assets/newlogosmpl/MPL BLUE LOGO.png";
+import { Holiday } from "../seasonal";
 import { teamMembers } from "../data/team";
 
 function SocialIcon({ label, href, children }) {
@@ -207,7 +208,8 @@ const Header = () => {
       }`}
     >
       <div className="container-custom py-0">
-        <div className="flex items-center justify-between">
+        <div className="relative flex items-center justify-between">
+          <Holiday part="HeaderGarland" />
           <div className="flex items-center">
             <a
               href="tel:7262044044"

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, ChevronRight } from "lucide-react";
+import { Holiday } from "../../seasonal";
 
 const renderIllustration = (id) => {
   if (id === "family") {
@@ -240,7 +241,8 @@ const PracticeAreas = () => {
   ];
 
   return (
-    <section className="py-24 bg-white" id="services">
+    <section className="relative py-24 bg-white" id="services">
+      <Holiday part="PaperFlakes" side="right" set="a" seed={1} />
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
         <div className="text-center mb-12 md:mb-16">
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-mpl-navy mb-4 leading-tight">
